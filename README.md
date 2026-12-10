@@ -1,38 +1,27 @@
-# 👋 逸航
+<h1 align="center">逸航</h1>
 
-[Français](#français) · [中文](#中文) · [English](#english)
+<p align="center"><strong>中文 · Français · English</strong></p>
 
----
+<p align="center">学生，关注政治经济学、哲学、人工智能与开源软件。</p>
 
-## Français
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fyihang&amp;theme=github_dark">
+    <img alt="GitHub 贡献趋势" width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fyihang&amp;theme=github">
+  </picture>
+</p>
 
-Bonjour, je m’appelle 逸航. Je poursuis des études et je m’intéresse à ces sujets :
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fyihang&amp;theme=github_dark">
+    <img alt="GitHub 活动统计" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fyihang&amp;theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fyihang&amp;theme=github_dark">
+    <img alt="公开仓库的主要编程语言分布" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fyihang&amp;theme=github">
+  </picture>
+</p>
 
-- 📚 Économie politique et philosophie
-- 💻 Intelligence artificielle et logiciels libres et open source
-
-## 中文
-
-你好，我是逸航，一名学生。我的兴趣包括：
-
-- 📚 政治经济学与哲学
-- 💻 人工智能与开源软件
-
-## English
-
-Hi, I’m 逸航. I’m a student interested in:
-
-- 📚 Political economy and philosophy
-- 💻 Artificial intelligence and open-source software
-
-<!--
-Remplacez les adresses ci-dessous, puis retirez ce commentaire pour afficher les liens.
-将下方地址替换为真实链接，再移除注释标记和说明文字。
-Replace the addresses below, then remove the comment markers and these instructions to display the links.
-
----
-
-[Site personnel / 个人网站 / Website](https://example.com/)
-· [Projets / 项目 / Projects](https://github.com/YOUR-USERNAME?tab=repositories)
-· [Courriel / 邮箱 / Email](mailto:contact@example.com)
+<!-- 将占位链接替换为真实地址，再移除注释标记和本行说明。
+[个人网站](https://example.com/) · [项目](https://github.com/fyihang?tab=repositories) · [邮箱](mailto:contact@example.com)
 -->
