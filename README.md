@@ -1,27 +1,35 @@
-<h1 align="center">逸航</h1>
+# Yihang
 
-<p align="center"><strong>中文 · Français · English</strong></p>
+**Languages · Chinese, French, and English**
 
-<p align="center">学生，关注政治经济学、哲学、人工智能与开源软件。</p>
+Student in Information and Communication Engineering with interests in artificial intelligence, political economy, and philosophy.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fyihang&amp;theme=github_dark">
-    <img alt="GitHub 贡献趋势" width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fyihang&amp;theme=github">
-  </picture>
-</p>
+### Open-source contributions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fyihang&amp;theme=github_dark">
-    <img alt="GitHub 活动统计" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fyihang&amp;theme=github">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fyihang&amp;theme=github_dark">
-    <img alt="公开仓库的主要编程语言分布" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fyihang&amp;theme=github">
-  </picture>
-</p>
+Contributions include maintaining network rules, improving a tool for scanning local networks, and developing features for AI-assisted text review.
 
-<!-- 将占位链接替换为真实地址，再移除注释标记和本行说明。
-[个人网站](https://example.com/) · [项目](https://github.com/fyihang?tab=repositories) · [邮箱](mailto:contact@example.com)
+### Areas of interest
+
+Networking software, automation, AI agents, and open-source tools for research and documentation.
+
+### Open source in practice
+
+Open-source tools support document editing and text review, with an emphasis on workflows that can be repeated and adapted across tasks.
+
+### GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img alt="Contribution heatmap from the public GitHub profile" src="assets/contributions-light.svg" width="780">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img alt="Primary programming languages by public, non-fork repository count" src="assets/languages-light.svg" width="780">
+</picture>
+
+<sub>Charts based on public GitHub data as of December 10, 2026.</sub>
+
+<!-- Replace the placeholders and remove this comment to display these links.
+[Website](https://example.com/) · [Projects](https://github.com/fyihang?tab=repositories) · [Email](mailto:contact@example.com)
 -->
