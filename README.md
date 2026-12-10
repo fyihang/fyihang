@@ -1,6 +1,6 @@
 # Yihang
 
-**Languages · Chinese, French, and English**
+**Languages · 中文, Français, and English**
 
 Student in Information and Communication Engineering with interests in artificial intelligence, political economy, and philosophy.
 
